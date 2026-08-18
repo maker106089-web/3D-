@@ -1,0 +1,263 @@
+/* --- 全局樣式設定 --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans TC', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 導覽列 Navbar --- */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.navbar .logo {
+    color: #38bdf8;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
+
+/* --- 主視覺 Hero Section --- */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.hero-section .subtitle {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.rules-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #334155;
+    border-left: 5px solid #ef4444;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.rules-card h3 {
+    color: #f87171;
+    margin-bottom: 10px;
+}
+
+.rules-card ul {
+    padding-left: 20px;
+}
+
+/* --- 課程大綱 Schedule --- */
+.schedule-section {
+    padding: 50px 0;
+}
+
+.schedule-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0f172a;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.week-title {
+    grid-column: 1 / -1;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0284c7;
+    margin-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #0284c7;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-header .date {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.tag {
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.tag-assistant { background-color: #f59e0b; }
+.tag-main { background-color: #10b981; }
+
+.card ul {
+    padding-left: 18px;
+    color: #475569;
+}
+
+/* --- 生活專案 Life Project --- */
+.project-section {
+    background-color: #e2e8f0;
+    padding: 50px 0;
+}
+
+.project-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.step-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    position: relative;
+}
+
+.step-num {
+    width: 35px;
+    height: 35px;
+    background-color: #0284c7;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 10px auto;
+}
+
+/* --- 快捷鍵 Shortcuts --- */
+.shortcuts-section {
+    padding: 50px 0;
+}
+
+.shortcuts-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.shortcut-group {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.shortcut-group h3 {
+    margin-bottom: 12px;
+    color: #0f172a;
+    font-size: 1.1rem;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 5px;
+}
+
+.shortcut-group ul {
+    list-style: none;
+}
+
+.shortcut-group li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+kbd {
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 2px 5px;
+    font-family: monospace;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+/* --- 頁尾 Footer --- */
+footer {
+    background-color: #0f172a;
+    color: #64748b;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
